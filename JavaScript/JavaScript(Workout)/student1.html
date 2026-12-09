@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT</title>
+</head>
+
+<body>
+    <div>
+        <script>
+            let a = prompt("Enter your name")
+            let b = prompt("Enter your age")
+            let c = prompt("Enter your email")
+            if (Number(b) > 18) {
+                let tamil = Number(prompt("enter in your tamil mark"))
+                let english = Number(prompt("enter in your english mark"))
+                let maths = Number(prompt("enter in your maths mark"))
+                let physics = Number(prompt("enter in your physics mark"))
+                let chemistry = Number(prompt("enter in your chemistry mark"))
+                let computer = Number(prompt("enter in your computer science mark"))
+
+                if (tamil>35 &&  english> 35&& maths>35&& physics>35&&  chemistry>35&&  computer>35) {
+                    confirm("pass")
+                    let totalMarks = tamil + english + maths + physics + chemistry + computer;
+                    alert("Your total mark: " + totalMarks);
+                    if (totalMarks > 500) {
+                        alert("A.V.C. College Autonomous");
+                    } else if (totalMarks > 400) {
+                        alert("Dharmapuram Adhinam Arts College");
+                    } else if (totalMarks > 250) {
+                        alert("Deen College of Arts & Science");
+                    }
+                } else {
+                    alert('fail');
+                }
+            }
+            else {
+                confirm("your not eligible")
+            }
+        </script>
+    </div>
+</body>
+
+</html>

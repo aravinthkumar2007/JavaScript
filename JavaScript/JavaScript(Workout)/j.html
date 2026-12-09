@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jquery</title>
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        #fadeBox {
+            background-color: rgb(8, 245, 114);
+            border-radius: 100px;
+        }
+
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 100px;
+        }
+
+        .master {
+            width: 100px;
+            height: 100px;
+            position: relative;
+            animation-duration: 10s;
+            animation-timing-function: ease-in-out;
+            animation-name: we;
+            display: block;
+            justify-content: center;
+        }
+
+        @keyframes we {
+            0% {
+                left: 0px;
+                top: 0px;
+            }
+
+            30% {
+                left: 50px;
+                top: 100px;
+                transform: skew(50deg, 50deg);
+            }
+
+            50% {
+                left: 1000px;
+                top: 0px;
+                transform: rotate(360deg);
+            }
+
+            70% {
+                left: 50px;
+                top: 100px;
+                transform: scale(2.5);
+            }
+
+            100% {
+                right: 0px;
+                top: 0px;
+            }
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="container">
+
+            <h1>jQuery</h1>
+
+            <button id="fadeInBtn">view animal</button>
+            <button id="fadeOutBtn">clear animal</button>
+            <button id="slideUpBtn">upside go</button>
+            <button id="slideDownBtn">Down side go</button>
+            <button id="animateBtn">Animate</button>
+
+
+            <div class="box hidden" id="fadeBox"><img
+                    src="https://static.vecteezy.com/system/resources/thumbnails/055/317/536/small/flat-illustration-in-a-simple-children-s-style-cute-panda-on-white-background-vector.jpg"
+                    width="100px"></div>
+            <div class="box" id="slideBox"><img
+                    src="https://cdn.pixabay.com/photo/2025/07/10/11/33/sat-9706519_1280.jpg" width="100px"></div>
+            <div class="master" id="animateBox"></div>
+        </div>
+
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+        <script>
+            $(document).ready(function () {
+                $("#fadeInBtn").click(function () {
+                    $("#fadeBox").fadeIn(3000);
+                });
+
+                $("#fadeOutBtn").click(function () {
+                    $("#fadeBox").fadeOut(3000);
+                });
+
+                $("#slideUpBtn").click(function () {
+                    $("#slideBox").slideUp(1000);
+                });
+
+                $("#slideDownBtn").click(function () {
+                    $("#slideBox").slideDown(1000);
+                });
+                 $("#animateBtn").click(function() 
+
+            
+            {
+                $("#animateBox").animate(
+                {
+                    width: "200px",
+                    height: "200px",
+                    backgroundColor: "darkgreen",
+                    borderradius: "50px",
+                    marginLeft: "50px",
+                    
+                   
+                },
+                1000, function()
+                {
+                    $(this).css('background-color', '#2ecc71');
+                });
+            });
+            });
+        </script>
+    </body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic</title>
+</head>
+<body>
+    <div>
+        <input type="number" name="" id="age">
+        <input type="number" name="" id="voter">
+
+        <button onclick="sub()">submit</button>
+        <p id="res"></p>
+    </div>
+    <div>
+        <script>
+            let a = document.getElementById("age")
+            let b = document.getElementById("voter")
+            function sub() {
+                age = Number(a.value)
+                voter = Number(b.value)
+
+                if (age > 18 && voter > 900000000) {
+                    alert("You are eligible")
+
+                }
+                else {
+                    alert("your Not eligible")
+                }
+
+            }
+        </script>
+    </div>
+</body>
+</html>
